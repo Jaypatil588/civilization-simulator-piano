@@ -1,0 +1,5 @@
+pygame
+openai
+numpy
+python-dotenv
+
