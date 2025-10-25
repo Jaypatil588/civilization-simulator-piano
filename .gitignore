@@ -1,0 +1,8 @@
+src/__pycache__
+.env
+simulation.log
+/Users/senpai/Desktop/projects/minecraft-simulation/src/utils/__pycache__
+src/ai/__pycache__/__init__.cpython-311.pyc
+src/utils/__pycache__/combat_system.cpython-311.pyc
+src/utils/__pycache__/shelter_utils.cpython-311.pyc
+src/utils/__pycache__/__init__.cpython-311.pyc
